@@ -1,0 +1,20 @@
+{
+  "cutoff_initial_until": "2018-09-30",
+  "batch_02_from": "2019-06-01",
+  "after_initial": {
+    "rows": 1103692,
+    "fraud_rows": 1293,
+    "sum_amount": 44976235.53
+  },
+  "after_batch_01": {
+    "rows": 1160301,
+    "fraud_rows": 1790,
+    "sum_amount": 47234734.64
+  },
+  "after_batch_02": {
+    "rows": 1228058,
+    "fraud_rows": 2322,
+    "sum_amount": 49954833.61
+  },
+  "cards_changed_in_batch_01": 30
+}
